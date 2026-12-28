@@ -92,4 +92,4 @@ The project aims to identify sales trends, delivery challenges, customer satisfa
 
 ## Project Presentation
 
-A PowerPoint presentation containing screenshots of all seven Power BI dashboard pages will be available in this repository.
+[View Olist Power BI Dashboard Presentation](<Data%20Analytics%20Suhan%20Ahmed.pptx>)
