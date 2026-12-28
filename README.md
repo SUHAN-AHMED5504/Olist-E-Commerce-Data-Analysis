@@ -22,47 +22,63 @@ The project focuses on analysing business performance, customer behaviour, produ
 - Business Analytics
 
 ## Project Analysis
+1. SQL Analysis
 
-### Excel
-- Data cleaning and preparation.
-- Data analysis using formulas and PivotTables.
-- Dashboard development.
+Data querying and business problem-solving.
 
-### Power BI
-## 📊 Power BI Dashboard
+Data analysis using aggregations and joins.
 
-The final stage of this project involved building an interactive Power BI report consisting of 7 pages.
+Extracting meaningful business insights.
 
-### Dashboard Pages
+2. Python Analysis
 
-1. **Introduction** – Project overview and objectives.
-2. **Sales Analytics** – Sales trends and payment analysis.
-3. **Seller Performance** – Seller-level business performance.
-4. **Sales and Business Performance** – Overall business KPIs and performance.
-5. **Product & Category Analysis** – Product and category insights.
-6. **Customer Analysis** – Customer-related business insights.
-7. **Business Problems, Solutions & Recommendations** – Identified business challenges and suggested improvements.
+Importing Olist datasets.
 
-### Power BI Features
-- Interactive KPI cards and visualizations.
-- Data modelling and relationships.
-- DAX measures and calculations.
-- Interactive slicers and filters.
-- Business insights and recommendations.
+Data cleaning and preparation.
 
-### Download Power BI Project
+Exploratory Data Analysis (EDA).
 
-The complete Power BI report is available here:
+Data analysis and visualization.
 
-File format: PBIX (ZIP compressed).
+3. Excel Analysis
 
-### SQL
-- Data querying and business problem-solving.
-- Aggregations, joins and analytical queries.
+Data cleaning and preparation.
 
-### Python
-- Dataset importing and preparation.
-- Data cleaning and exploratory analysis.
+Data analysis using formulas and PivotTables.
+
+Dashboard development.
+
+4. Power BI Dashboard
+
+The final stage involved developing an interactive Power BI report consisting of seven pages.
+
+Dashboard Pages
+
+Introduction – Project overview and objectives.
+
+Sales Analytics – Sales trends and payment analysis.
+
+Seller Performance – Seller-level business performance.
+
+Sales and Business Performance – Overall business KPIs and performance.
+
+Product & Category Analysis – Product and category insights.
+
+Customer Analysis – Customer-related business insights.
+
+Business Problems, Solutions & Recommendations – Identified business challenges and suggested improvements.
+
+Power BI Features
+
+Interactive KPI cards and visualizations.
+
+Data modelling and relationships.
+
+DAX measures and calculations.
+
+Interactive slicers and filters.
+
+Business insights and recommendations.
 
 ## Key Business Areas
 - Sales & Payment Analysis
