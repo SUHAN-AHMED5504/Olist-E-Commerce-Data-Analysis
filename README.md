@@ -69,7 +69,7 @@ The final stage involved developing an interactive Power BI report consisting of
 
 **Download Power BI Project:**
 
-[Download Olist Power BI Dashboard]. https://drive.google.com/file/d/11ntF9jFFK85geoAcVG565wdMuH6N7zyz/view?usp=sharing
+[Download Olist Power BI Dashboard] https://drive.google.com/file/d/11ntF9jFFK85geoAcVG565wdMuH6N7zyz/view?usp=sharing
 
 ## Key Business Areas
 
