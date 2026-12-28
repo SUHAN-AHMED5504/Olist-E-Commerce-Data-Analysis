@@ -29,10 +29,32 @@ The project focuses on analysing business performance, customer behaviour, produ
 - Dashboard development.
 
 ### Power BI
+## 📊 Power BI Dashboard
+
+The final stage of this project involved building an interactive Power BI report consisting of 7 pages.
+
+### Dashboard Pages
+
+1. **Introduction** – Project overview and objectives.
+2. **Sales Analytics** – Sales trends and payment analysis.
+3. **Seller Performance** – Seller-level business performance.
+4. **Sales and Business Performance** – Overall business KPIs and performance.
+5. **Product & Category Analysis** – Product and category insights.
+6. **Customer Analysis** – Customer-related business insights.
+7. **Business Problems, Solutions & Recommendations** – Identified business challenges and suggested improvements.
+
+### Power BI Features
+- Interactive KPI cards and visualizations.
 - Data modelling and relationships.
-- DAX measures and calculated columns.
-- Interactive business dashboards.
-- Sales, customer, product and seller analysis.
+- DAX measures and calculations.
+- Interactive slicers and filters.
+- Business insights and recommendations.
+
+### Download Power BI Project
+
+The complete Power BI report is available here:
+
+File format: PBIX (ZIP compressed).
 
 ### SQL
 - Data querying and business problem-solving.
@@ -57,3 +79,4 @@ The project aims to identify sales trends, delivery challenges, customer satisfa
 **Training Institute:** AchieversIT  
 **Project Type:** Data Analytics Course Project  
 **Dataset:** Brazilian Olist E-Commerce Dataset
+Download:https://drive.google.com/file/d/11ntF9jFFK85geoAcVG565wdMuH6N7zyz/view?usp=drive_link
