@@ -88,7 +88,7 @@ The project aims to identify sales trends, delivery challenges, customer satisfa
 
 **Training Institute:** AchieversIT  
 **Project Type:** Data Analytics Course Project  
-**Dataset:** Brazilian Olist E-Commerce Dataset  https://drive.google.com/file/d/11ntF9jFFK85geoAcVG565wdMuH6N7zyz/view?usp=sharing
+**Dataset:** Brazilian Olist E-Commerce Dataset
 
 ## Project Presentation
 
